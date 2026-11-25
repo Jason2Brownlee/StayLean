@@ -1,17 +1,17 @@
 # Stay Lean
 
-* **Stay Lean**: _A little help getting back on the path_
+Book.
 
 ## Run
 
 How to run the book locally:
 
 ```bash
-git clone ...
+git clone https://github.com/Jason2Brownlee/StayLean.git
+cd StayLean
 hugo server
+open http://localhost:1313/
 ```
-
-Visit: ``
 
 
 ## Install
