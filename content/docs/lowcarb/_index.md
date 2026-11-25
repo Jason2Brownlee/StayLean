@@ -1,6 +1,6 @@
 ---
 title: "Low Carb"
-weight: 1
+weight: 60
 params:
   bookCollapseSection: true
 ---

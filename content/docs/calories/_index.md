@@ -1,6 +1,6 @@
 ---
 title: "Calories"
-weight: 1
+weight: 70
 params:
   bookCollapseSection: true
 ---

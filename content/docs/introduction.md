@@ -3,10 +3,51 @@ title: Introduction
 weight: 10
 ---
 
-why i need this book
+# Introduction
 
-what is this book
 
-how to use this book
+retire early
+once FI, health is the highest priority
+in fact, it is always the highest priority, we just forget
+without health, there's nothing else
 
-objections to this book
+for me health is:
+- being lean
+- being strong
+
+look and feel good, be able to operate the body fully
+
+this is my FIRE or RE health and fitness guide
+because i slip all the time
+
+
+## why i need this book
+slipping and have to remember the same lessons
+many many times now
+typically have to re-read the same books, go through the same recovery diet, same self talk
+can we speed this up? write it down so next time is faster?
+there will be a next time, there's always a slip
+but keeping the book out and flipping to a page
+re-reading a lesson might get things back on track faster
+
+## what is this book
+short book with motivating essays and aphorisms on getting and staying lean
+short, as in 100 pages or less and perhaps small
+personal book, just for me
+
+## but really why?
+why stay lean? why be strong?
+this book will have the reminders
+
+## how to use this book
+flip to a page and read
+
+## objections to this book
+so many books on this kind of thing already
+yes, but it is tailored to what works on me
+	maybe it will work on you too
+based on my lessons, my re-reading, my recover schedule
+eating disorders? other disorders
+
+
+

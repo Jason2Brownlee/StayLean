@@ -1,6 +1,6 @@
 ---
 title: "Biology"
-weight: 1
+weight: 50
 params:
   bookCollapseSection: true
 ---

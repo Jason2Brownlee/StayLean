@@ -1,6 +1,6 @@
 ---
 title: "Exercise"
-weight: 1
+weight: 90
 params:
   bookCollapseSection: true
 ---
