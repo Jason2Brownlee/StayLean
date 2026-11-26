@@ -3,7 +3,6 @@ title: The 24-Hour Challenge
 weight: 1
 ---
 
-
 # The 24-Hour Challenge
 
 Getting back on the path can feel impossible. So make it a small one.
