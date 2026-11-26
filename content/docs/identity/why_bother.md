@@ -38,3 +38,28 @@ Health and fitness cannot be purchased, they can only be earned. It is also the 
 
 
 
+## Quick Whys
+
+* so my t-shirts fit
+* so i don't have to breath in in public
+* so i can swim with the boys at the pool or the beach
+* to set an example
+* so i feel great every day
+* so i can enjoy the summer
+* so i can exercise freely
+* so i feel less self concious
+* so i live longer
+* so i am healthy for longer
+* so my back hurts less and less often
+* so i have better skin
+* so i have less dandruf
+* so i don't have to wear my fat pants
+* so my belly does not stick out when sitting at the desk
+* so i can wear my normal jenes
+* so i can by new shirts and look good
+* so i look good for my wife
+* so i set a good example for my sons
+* so i feel amazing
+* so i look great in a t-shirt
+* so i can go in the pool with the boys
+* so clothes fit well
