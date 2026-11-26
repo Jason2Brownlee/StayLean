@@ -20,5 +20,6 @@ no regular gym
 listening to podcasts while eating
 watching video while eating
 trips to supermarket juet to get dessert or junk foods
-
+not weighing in the morning, not tracking
+not tracking estimated calories for meals
 
