@@ -43,17 +43,35 @@ recovery is slow, it does not have to be
 lots of re-reading books, remembering key ideas/moivations/ remmebering challenges
 skip that and jumpy straight to the best ideas and best actions that work on me
 
+
+
 ## what is this book
 short book with motivating essays and aphorisms on getting and staying lean
 short, as in 100 pages or less and perhaps small
 personal book, just for me
 
+thesis:
+- exercise for strength
+- diet for health
+- body fat is a sign you are not healthy
+
 ## but really why?
 why stay lean? why be strong?
 this book will have the reminders
 
+- stay fit and healthy into old age
+- enjoy time with children and grandchildren
+- enjoy travel
+
 ## how to use this book
 flip to a page and read
+
+
+how to stay lean
+- body weight exercise, walking, occasional jogging, gym
+- eat real whole foods, low carb diet
+- intermittent fasting, 16:8 or 18:6
+- sauna
 
 ## objections to this book
 so many books on this kind of thing already

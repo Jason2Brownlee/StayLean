@@ -1,4 +1,0 @@
-
-
-
-why bother be lean
