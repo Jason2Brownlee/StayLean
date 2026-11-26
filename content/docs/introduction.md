@@ -20,6 +20,13 @@ look and feel good, be able to operate the body fully
 this is my FIRE or RE health and fitness guide
 because i slip all the time
 
+not an expert
+this is what works for me, has worked for me
+	what i think works for me
+i am not an expert
+none of this is expert advice
+none of the things in this book are my ideas, probably
+a filter for things that work on me from years of reading books and listening to podcasts
 
 ## why i need this book
 slipping and have to remember the same lessons
@@ -29,6 +36,12 @@ can we speed this up? write it down so next time is faster?
 there will be a next time, there's always a slip
 but keeping the book out and flipping to a page
 re-reading a lesson might get things back on track faster
+
+this will be more efficient
+i slip 2-3 times a year, typically after a holiday/celebration/bday/xmas/etc,
+recovery is slow, it does not have to be
+lots of re-reading books, remembering key ideas/moivations/ remmebering challenges
+skip that and jumpy straight to the best ideas and best actions that work on me
 
 ## what is this book
 short book with motivating essays and aphorisms on getting and staying lean
