@@ -15,3 +15,5 @@ buy from wishlist
 re-read favourites often
 
 not having a handful of books you are wokring through is a sign you have slipped
+
+this is to avoid bordom and to incentivise exercise

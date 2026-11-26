@@ -11,3 +11,5 @@ never listen while eating
 worse is a video while eating, never
 
 most of my lunches are alone
+
+this is to avoid mindless eat and habitual eating
