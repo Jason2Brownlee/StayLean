@@ -1,27 +1,44 @@
+---
+title: Measure What Matters
+weight: 60
+---
 
+# Measure What Matters
 
-measure
+Stop guessing how you're doing. Measure it.
 
+You cannot reliably manage something you refuse to measure, particularly when things aren't going well.
 
-# Benchmark
+## Track Your Weight
 
-I measure my weight every morning and have done since about 2016.
+Weigh yourself regularly. Write it down. Plot it on a graph.
 
-I used to measure my waste circumference as well, but stopped after the pandemic (for some reason).
+Look at the trend rather than individual measurements. Daily fluctuations are noise. The longer-term direction is what matters.
 
-For reference, I am about 182cm tall (1.82m) or about 6 feet.
+Use the graph to identify warning signs before a small setback becomes a substantial one.
 
-## Target Weight
+Set modest, realistic goals for the end of each month.
 
-* lean: 58-62kg
-* normal: 65kg
-* over: 70kg
-* alarm: >70kg requires intervention (brainwashing)
-* meltdown: >80kg break glass (it has happened!)
+**Measure to inform yourself, not to judge yourself.**
 
- ## Target Waist Circumfrance
+## Track Your Calories
 
-* lean: 88-90cm
-* normal: 90cm
-* alarm: >95cm require intervention (brainwashing)
-* meltdown: >105cm break glass (it has happened!)
+Plan your meals. Know what you intend to eat before you eat it.
+
+Record what you actually eat, including when things don't go according to plan.
+
+Be accurate. Be consistent. Be objective.
+
+The purpose of tracking is to understand your behaviour, not to punish yourself for it.
+
+## Face the Numbers
+
+The temptation to stop measuring is greatest when things aren't going well.
+
+You don't want to see the graph. You don't want to know how much you've eaten.
+
+But avoiding the numbers does not change them.
+
+Use measurements to identify problems and make sensible adjustments to your routine.
+
+**The numbers are feedback. Use them.**

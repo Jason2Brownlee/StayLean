@@ -3,7 +3,6 @@ title: Respect Hunger
 weight: 50
 ---
 
-
 # Respect Hunger
 
 Don't underestimate hunger. It is one of the most fundamental biological drives you possess.
