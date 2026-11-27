@@ -1,16 +1,54 @@
+---
+title: Ancient Biology, Modern World
+weight: 30
+---
 
+# Ancient Biology, Modern World
 
-you evolved in a scacity environment
-it's built into you
-not will power, it's genes
+You have a body adapted to a world that no longer exists.
 
-everthing in your body is telling you to eat more, eat now, store calories, there might not be more in the future
+For much of human history, food was not guaranteed. Obtaining enough calories was a matter of survival. The ability to seek out food, consume it and store surplus energy was an advantage.
 
-that env is gone
-there's lots of food, it's easy to get, it's really cheap
+Your appetite is not a character flaw. It is a product of evolution.
 
-we are fighting this basic drive
-work with it, feed it the right things, let it go at meal times, pull it in between meals
-work with it
-	only have what you can eat on hand/in house
+Eat now. Eat enough. Store energy. There might not be more tomorrow.
 
+These drives helped keep your ancestors alive.
+
+## Scarcity Is Gone
+
+Food is everywhere. It is abundant, cheap, convenient and available at almost any hour of the day.
+
+You can obtain more calories in five minutes than your ancestors might have spent hours acquiring.
+
+The environment has changed. Your fundamental biology has not kept pace.
+
+**You have ancient instincts living in a modern supermarket.**
+
+## Work With Your Biology
+
+Stop expecting willpower to defeat biology every hour of every day.
+
+Work with it.
+
+Eat satisfying meals. Choose foods that leave you comfortably full. Give your appetite an opportunity to be satisfied rather than constantly frustrated.
+
+Arrange your environment so that your natural desire to eat works in your favour.
+
+Keep foods in the house that support your goals. Remove unnecessary temptations. Make nutritious, satisfying meals the easiest option.
+
+You cannot eliminate your appetite, nor should you try.
+
+**Change the environment, not the instinct.**
+
+## Understand the Urge
+
+The next time you feel compelled to keep eating despite being comfortably full, recognise what is happening.
+
+An ancient drive is operating in an environment of abundance.
+
+You don't have to act on every impulse. Nor do you need to spend your life fighting them.
+
+Eat well. Eat enough. Enjoy your meals. Arrange your surroundings intelligently.
+
+**You cannot out-evolve your biology. But you can outsmart your environment.**

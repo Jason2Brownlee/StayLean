@@ -81,4 +81,8 @@ based on my lessons, my re-reading, my recover schedule
 eating disorders? other disorders
 
 
+## what is this book
+a collection of very short motivating essays
+pick it up, read one or two, get a mental reset
+get on the path, stay on the path,
 

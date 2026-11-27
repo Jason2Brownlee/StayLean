@@ -3,7 +3,6 @@ title: The Addiction Analogy
 weight: 9
 ---
 
-
 # The Addiction Analogy
 
 Eating ice cream until you feel sick, waiting an hour, then eating more is not enjoyment.
