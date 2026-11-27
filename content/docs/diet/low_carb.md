@@ -1,28 +1,82 @@
+---
+title: Eat Low Carb
+weight: 60
+---
 
 
-eat low carb
+# Eat Low Carb
 
-what is it?
-how to do it
-why do it
-objections and problems
+Why do you keep forgetting something that has worked for you so many times?
 
+You know how much easier it is to manage your appetite when you eat low carb. You know how satisfying the meals are. You know how much less effort it takes to manage your calories.
 
+And yet, every year, you need to rediscover it.
 
-Insulin Hypothesis Perspective:
-- Carbohydrate Intake: Consuming carbohydrates, especially refined carbs and sugars, increases insulin production.
-- Insulin and Fat Storage: Elevated insulin levels promote fat storage and inhibit fat breakdown.
-- Fat Accumulation: Increased insulin causes more calories to be stored as fat, leading to fat accumulation.
-- Reduced Energy Availability: As fat cells hoard calories, less energy is available for the body's immediate needs.
-- Increased Appetite and Overeating: The body responds to perceived energy deficiency by increasing hunger and appetite.
-- Decreased Physical Activity: Energy deficiency leads to fatigue and reduced motivation to be physically active.
-- Weight Gain and Obesity: The combination of increased fat storage, increased appetite, and decreased physical activity leads to weight gain.
-- Reinforcement Cycle: The cycle of high insulin, fat storage, hunger, and inactivity perpetuates itself.
+Remember what works.
 
-The fat steals the calories we eat, we feel hungry/crave foods and have no energy to do exercise we use to. God damn it!
+## What Is Low Carb?
 
-The solution is to improve insulin sensitivity. Cut carbs, the body then uses the fat we already have auto-magically, and we get skinny.
+It is remarkably simple.
 
-It's not a diet, you eat as much meat and veg as you want for the rest of your life and your abs pop out. For example, I ate a massive plate of bacon and eggs for lunch and made myself physically ill by eating all the worlds pork ribs and veg for dinner last night and am still down 500g this morning. I basically lose 500g/day until I hit 58-60kg where things level out and my abs pop out again.
+Build your meals around meat, fish, eggs, vegetables and salads. Reduce your consumption of bread, pasta, rice and other starches. Avoid sugary drinks and highly processed snacks.
 
-As I said, it works for me every time, but I forget and need to be reminded every few years, hence the re-reading. His hypothesis is pretty widely agreed upon now. There are criticisms of it, but they are weak by my reading. Also, the shit works, so who fucking cares. My guts still hurt from how much ribs I stuffed in there last night.
+Eat satisfying meals made from whole foods.
+
+You don't need special products, complicated recipes or expensive supplements.
+
+## Why It Works
+
+The carbohydrate-insulin hypothesis provides an interesting biological explanation for why low carb may work so well.
+
+According to the hypothesis, the following cycle develops:
+
+1. Eating refined carbohydrates and sugars stimulates insulin secretion.
+2. Elevated insulin promotes fat storage and suppresses fat breakdown.
+3. More energy is directed towards fat storage.
+4. Less energy is available for immediate use.
+5. Hunger and cravings increase.
+6. Energy and motivation for physical activity decrease.
+7. You eat more, move less and accumulate more fat.
+8. The cycle reinforces itself.
+
+In effect, the hypothesis proposes that excessive fat storage contributes to overeating rather than simply being a consequence of it.
+
+Your fat is stealing your calories. You're hungry despite having eaten. You're tired despite having abundant energy stored on your body.
+
+God damn it.
+
+The proposed solution is to reduce carbohydrate consumption, reduce insulin secretion and allow the body greater access to its stored energy.
+
+The precise extent to which this mechanism drives obesity remains disputed. Nevertheless, the hypothesis provides a compelling reason to reconsider a diet dominated by refined carbohydrates.
+
+## How to Do It
+
+Keep it simple.
+
+Eggs for lunch. Meat and vegetables for dinner. Salads. Fish. Fruit where it works for you.
+
+Eat enough to feel comfortably full.
+
+Don't turn low carb into another exercise in enduring hunger. That defeats one of its principal advantages.
+
+Equally, don't mistake low carb for permission to eat until you feel physically ill. A mountain of pork ribs still contains a mountain of calories.
+
+**The advantage of low carb is that you can feel satisfied while eating less, not that you can eat without consequence.**
+
+## Remember Your Experience
+
+You have repeatedly found low carb easier than trying to moderate your consumption of refined carbohydrates.
+
+Less hunger. Fewer cravings. Less thinking about food. Less reliance on willpower.
+
+And you genuinely enjoy the meals.
+
+You don't need to settle every scientific disagreement about insulin, metabolism and obesity before putting this knowledge to use.
+
+The practical question is much simpler.
+
+What way of eating allows you to feel satisfied, maintain a healthy weight and get on with your life?
+
+You already have an answer.
+
+**Stop rediscovering what you already know.**
