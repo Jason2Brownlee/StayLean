@@ -1,14 +1,46 @@
+---
+title: Don't Cheat
+weight: 30
+---
 
+# Don't Cheat
 
+Why spend seven days working to achieve something only to deliberately undo it?
 
-don't cheat
-so many calories
-you just have to lose them
-can take a string of 7 good days just to get back to base line
+A day of overeating can wipe out a week of progress. Then you have to spend another week (or more!) getting back to where you were.
 
+What a waste of time and effort.
 
-that being said
-you must enjoy celebrations, bdays, catchup with friends, xmas, so on etc.
+## Call It What It Is
 
-fast the day before
-do a challenge the day after
+A cheat day is not a celebration.
+
+It's a binge with a respectable name.
+
+You have given yourself permission to eat excessively. Worse, you've planned it in advance.
+
+Why make overeating a scheduled part of staying lean?
+
+**Don't build sabotage into your plan.**
+
+## Celebrate Real Things
+
+Enjoy birthdays. Enjoy Christmas. Enjoy dinner with friends and family.
+
+These are meaningful occasions. Participate in them fully.
+
+But there is a difference between enjoying a birthday dinner and spending an entire Saturday eating everything you can get your hands on.
+
+Celebrate the occasion rather than the opportunity to overeat.
+
+## Protect Your Progress
+
+Keep your normal eating and exercise routine around celebrations. Enjoy the occasion, then return to the path.
+
+Don't turn one indulgent meal into an indulgent weekend.
+
+Don't punish yourself afterwards. Get outside, exercise and resume your routine.
+
+You have worked hard to make progress. Protect it.
+
+**You don't need a day off from acting in your own self-interest.**

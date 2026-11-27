@@ -1,44 +1,64 @@
+---
+title: You Cannot Rush It
+weight: 50
+---
 
+# You Cannot Rush It
 
-how to get faster progress
+You spent months putting on weight. Why do you expect to lose it in a fortnight?
 
-basically cut calories, but then you're hungry and over eat
+You want to accelerate the process. Understandable. But most attempts to accelerate weight loss ultimately slow it down.
 
-# Accelerate Weight Loss
+You cut calories too aggressively. You get hungry. You overeat. You lose momentum.
 
-Not a lot works for me to accelerate weight loss.
-
-It is slow, e.g. 100-300g/day or about 1kg/week, typically less.
-
-Prevention is better, don't gain weight in the first place.
+**Impatience is often the enemy of progress.**
 
 ## Fasting
 
-Fasting does not work to accelerate the process.
+Fasting has not worked for you as a means of accelerating weight loss.
 
-It may work for one day.
+It works for a day. Then comes the hunger, the overeating and the tendency to stray from the path.
 
-Then there is overeating during re-feeding and the tendency to stray from the path.
+What matters is not what you achieve on Tuesday, but what you achieve across the entire week.
 
-## Steak
+A spectacular day is worth little if it comes at the expense of several good days.
 
-One thing that does work is to eat steak and eggs for dinner.
+## Simple Meals
 
-That's it. Just a steak and two fried eggs. Repeat daily.
+Eggs for lunch. Steak or lamb and steamed vegetables for dinner.
 
-This works. It is a reliable daily weight loss. But the effect is minimal and is disruptive to the family.
+You know from experience that simple, predictable meals make managing calories easier.
 
-Long term does it make a difference? Nope.
+Eating the same limited meals every day over the long term just works.
 
-## Compounding
+Probably not.
 
-Weight loss is like compound interest.
+**The best routine is the one you don't have to abandon.**
 
-First, you need to set things up in the right direction (habits).
+## Let It Compound
 
-Then, you need the small incremental daily changes to compound week over week, month over month.
+Think of weight loss like compound interest.
 
-Think in months, not weeks, and not days.
+First, establish the right habits. Then give those habits time to produce results.
 
-You'll be back to "normal" in 3-6 months, not 3-6 weeks.
+Small daily efforts accumulate. Day after day. Week after week. Month after month.
 
+Stop expecting dramatic changes every morning when you step on the scales.
+
+Think in months, not weeks. Certainly not days.
+
+Accept that getting back to where you want to be may take three to six months rather than three to six weeks.
+
+Those months will pass regardless.
+
+## Prevention Is Better
+
+Remember this frustration the next time you are tempted to abandon your good habits.
+
+Maintaining your progress is easier than having to make it all over again.
+
+You cannot undo months of neglect overnight. Nor can you recover the time spent repeating the same process.
+
+Establish a sensible routine. Stick to it. Let time do its work.
+
+**Stop trying to go faster. Start trying to go uninterrupted.**
