@@ -1,4 +1,19 @@
 baseURL = 'https://example.org/'
+# baseURL = 'https://jasonbrownlee.me/StayLean/'
 locale = 'en-us'
 title = 'Stay Lean'
 theme = 'hugo-book'
+
+[[menu.before]]
+  name = "Home"
+  url = "/"
+  weight = 1
+[[menu.before]]
+  name = "Description"
+  url = "/docs/"
+  weight = 2
+
+
+
+[params]
+	BookSearch = false

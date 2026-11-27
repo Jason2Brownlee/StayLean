@@ -1,13 +1,30 @@
 ---
-title: Stay Lean
+title: "Stay Lean"
 layout: landing
 ---
 
-# Stay Lean
+# Stay Lean: Help for Getting Back on the Path
 
-* **Stay Lean**: _A little help getting back on the path_
-* **Stay Lean**: _Help for Getting Back on the Path_
+Welcome! You have discovered my book:
 
-## Read:
+* **Stay Lean**: _Help for Getting Back on the Path_, Jason Brownlee, 2026.
 
-[docs](/docs)
+## Read the Book
+
+* Online: [Read Now](/docs)
+* Download: epub, pdf (_soon_)
+* Purchase: Kindle, Paperback (_soon_)
+
+## Table of Contents
+
+{{< chapter-toc >}}
+
+
+## Feedback
+
+Feedback is welcome, reach out any time:
+
+**Jason Brownlee**\
+Homepage: [https://JasonBrownlee.me](https://jasonbrownlee.me/)\
+Email: [Jason.Brownlee05@gmail.com](mailto:Jason.Brownlee05@gmail.com)
+
