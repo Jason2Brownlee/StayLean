@@ -1,78 +1,41 @@
+---
+title: Stop Trying to Fast Your Way Back
+weight: 40
+---
+# Stop Trying to Fast Your Way Back
 
+How many times do you need to make the same mistake?
 
-fasting
+You overeat one day. You decide to punish yourself by fasting the next.
 
-you eat badly one day
-you slip
+By dinner, you're starving. You overeat. You find something to snack on after dinner. Then something sweet.
 
-you think the solution is punshment the next day
-a fast
+One bad day becomes two.
 
-it's an error
+Your attempted solution has become part of the problem.
 
-by dinner you are starving and you will most likely eat
-then over eat
-then eat snacks after dinner
-then maybe something sweet
+## Remember Why It Fails
 
-if you eat lunch and dinner
-then don't skip them
+Fasting feels relatively easy when you've been eating low carb for weeks and your appetite is manageable.
 
-getting back on the path does not mean skipping a meal
+It is considerably harder immediately after a slip, when hunger and cravings are already difficult to manage.
 
-fasting is easy when you're eating low carb
-it's hard to very hard when going "cold turkey" from carbs
+Yet this is precisely when you keep attempting it.
 
+Stop doing this.
 
+**Don't respond to overeating by creating the conditions for more overeating.**
 
+## Return to Normal
 
-## Stop fasting
+Getting back on the path does not mean skipping a meal.
 
-You cannot starve the fat off.
+Eat lunch. Eat dinner.
 
-It always fails.
+Eat meat, eggs and vegetables. Eat until comfortably full. Enjoy feeling satisfied without constantly thinking about food.
 
-You skip a few meals, maybe for a few days.
+Return to your usual eating schedule. Return to the habits that work.
 
-Then you eat again and binge. Overeat. Worse off.
+You do not need to compensate for yesterday. You need to make today ordinary again.
 
-Don't do it.
-
-Eat until your full.
-
-Eat meat and fat. Feel full and happy.
-
-Just skip the carbs. It really works!
-
-
-## My Approach to Fasting
-
-I almost always skip breakfast (e.g. 18:6 fast), except on holiday.
-
-After a month or two low carb, I will skip the occasional lunch but then often over eat at dinner (e.g. 23:1 fast).
-
-After a long time low carb (months), I will fast for 1-3 days (e.g. 24, 48, 72 hour fasts).
-
-Fasting is a lot easier after eating low carb for a while because appetite disappears.
-
-When fasting, I drink water and black coffee only.
-
-
-## What to do if hungry while fasting?
-
-* stay way from people eating
-* stay out of the kitchen
-* get out of the house (walk)
-* drink a full glass of water all at once
-* drink coffee
-* drink decaf coffee
-* harden the fuck up
-
-
-## Problems
-
-- overeating for a given mean
-- overeating when not fasting anymore
-- ideas of food become cravings
-
-
+**The solution to a bad day is a normal day, not a punishment.**

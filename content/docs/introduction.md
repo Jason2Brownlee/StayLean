@@ -92,5 +92,8 @@ it is what has motivated me over the last 10+ years
 it is important to me
 not much of it may be true, the result is more important to me at this stage
 
+i reserve the right to change my mind in the future
+especially if i switch from cardio to doing a lot more weights
+or science changes
 
 
