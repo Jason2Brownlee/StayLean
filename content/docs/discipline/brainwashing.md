@@ -33,7 +33,7 @@ For a quick refresher, reread *The Case for Keto* and *The Obesity Code*.
 
 For a more substantial reset, work through the following:
 
-- _[The Case for Keto: The Truth About Low-Carb, High-Fat Eating](https://amzn.to/4b99BfF)_, Gary Taubes, 2022.
+- _[The Case for Keto: The Truth About Low-Carb, High-Fat Eating](https://amzn.to/4b99BfF)_, Gary Taubes, 2020.
 - _[Why We Get Fat: And What to Do About It](https://amzn.to/4bnslbr)_, Gary Taubes, 2010.
 - _[The Case Against Sugar](https://amzn.to/3z731sE)_, Gary Taubes, 2016.
 - _[The Obesity Code: Unlocking the Secrets of Weight Loss](https://amzn.to/3VMulW3)_, Jason Fung, 2016.
