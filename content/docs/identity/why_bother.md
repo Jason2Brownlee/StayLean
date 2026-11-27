@@ -1,65 +1,127 @@
-Why bother with health and fitness?
-
-- mental health
-	- look and feel strong
-	- look and feel healthy
-	- look and feel confident
-- physical health
-	- reduce likelihood of disease
-	- stay out of hospitals
-	- stay away from doctors
-- longevity
-	- longer lifespan
-	- longer health-span
-	- time with children and grandchildren
-- model behavior
-	- model behavior for children / role model
-	- show, not tell, what a healthy man is and does
-- vanity
-	- look good in the shower, pool, resort, beach, etc.
-	- look good to friends
-	- look good to family on events like birthdays and funerals
-- mental clarity
-	- clear and focused thinking
-	- full of mental energy
-- for wife
-	- remain fit and attractive to wife
-- for children
-	- role model of a man and husband
-	- continue to engage with them
-
-We pursue health and fitness, it is not achieved. Like brushing your teeth, it is daily maintenance to avoid decay. You never arrive.
-
-We brush teeth so that when we are older we still have natural teeth and can enjoy using them. This is instead of the alternative where teeth are lost or extracted, replaced with dentures and hard foods can no longer be eaten.
-
-Similarly we exercise for strength and eat well for health, for a future self. Strength can be enjoyed by the future self by physical independence and freedom of activity, like picking up a grandchild and carrying a bag of shopping. The alternative is continual assistance and physical weakness. Health can be enjoyed by the absence of disease and time around doctors and hospitals. Health again is independence and freedom.
-
-Health and fitness cannot be purchased, they can only be earned. It is also the most valuable thing you can possess. All other concerns build on top of it.
+---
+title: Why Bother?
+weight: 80
+---
 
 
+# Why Bother?
+
+What could possibly be more important than your health?
+
+You can have money, freedom, interesting projects and a wonderful family. Your ability to enjoy all of them depends, to a considerable extent, on your physical and mental health.
+
+Health and fitness deserve your attention every single day.
+
+## Mental Health
+
+You enjoy looking and feeling strong. Looking and feeling healthy. Looking and feeling confident.
+
+You enjoy the mental clarity that accompanies a good routine of eating, exercise and sleep.
+
+You think clearly. You have mental energy. You want to work on things. You feel engaged with life.
+
+Remember how good an ordinary day can feel when you're looking after yourself.
+
+**Feeling good is worth working for.**
+
+## Physical Health
+
+You want to reduce your likelihood of developing disease.
+
+You want to spend your time travelling, reading, exercising and working on interesting projects, not attending medical appointments and sitting in hospital waiting rooms.
+
+You want to remain physically capable and independent for as long as possible.
+
+Health is not merely the absence of disease. It is the freedom to do things.
+
+## Longevity
+
+You want a long lifespan, but more importantly, a long healthspan.
+
+What good are another twenty years if you cannot do the things you enjoy?
+
+You want decades of walking, swimming, travelling and spending time with your children and grandchildren.
+
+You are investing in the quality of those decades now.
+
+**Don't just pursue more years. Pursue more good years.**
+
+## Your Family
+
+You want to remain fit and attractive to your wife.
+
+You want to show your sons what a healthy man and husband looks like and how he conducts himself.
+
+Show them, don't tell them.
+
+Go to the gym with them. Swim with them. Travel with them. Continue to participate in their lives as they grow older.
+
+And eventually, do the same with their children.
+
+## Vanity
+
+You want to look good.
+
+In the mirror. In the shower. At the beach, the public pool and the resort.
+
+You want to look good when catching up with old friends and when seeing extended family at birthdays, weddings and funerals.
+
+You enjoy wearing clothes that fit well.
+
+These are perfectly legitimate motivations. You don't need to pretend otherwise.
+
+## You Never Arrive
+
+Health and fitness are pursued, not achieved.
+
+Think about brushing your teeth.
+
+You don't brush your teeth until they're clean and then declare the job finished forever. You brush them every day.
+
+You do it so that when you're seventy or eighty, you can still enjoy using your own teeth.
+
+Exercise and sensible eating are much the same. They are daily maintenance.
+
+You maintain your strength so your future self can pick up a grandchild, carry a bag of shopping and move around independently.
+
+You look after your health so your future self has a better chance of spending his time doing things he enjoys.
+
+**Health and fitness are maintenance, not milestones.**
+
+There is no finishing line. Accept this and stop looking for one.
 
 ## Quick Whys
 
-* so my t-shirts fit
-* so i don't have to breath in in public
-* so i can swim with the boys at the pool or the beach
-* to set an example
-* so i feel great every day
-* so i can enjoy the summer
-* so i can exercise freely
-* so i feel less self concious
-* so i live longer
-* so i am healthy for longer
-* so my back hurts less and less often
-* so i have better skin
-* so i have less dandruf
-* so i don't have to wear my fat pants
-* so my belly does not stick out when sitting at the desk
-* so i can wear my normal jenes
-* so i can by new shirts and look good
-* so i look good for my wife
-* so i set a good example for my sons
-* so i feel amazing
-* so i look great in a t-shirt
-* so i can go in the pool with the boys
-* so clothes fit well
+When your resolve is lacking, remind yourself of the small, concrete reasons you bother.
+
+- So your T-shirts fit well.
+- So you feel comfortable without sucking in your stomach.
+- So you can swim with the boys at the pool or beach.
+- So you can enjoy the summer.
+- So you can exercise freely.
+- So you feel less self-conscious.
+- So you can remain healthy and independent for longer.
+- So you can maintain a strong, capable back.
+- So you feel comfortable sitting at your desk.
+- So you can wear your favourite jeans.
+- So you can buy new clothes and enjoy wearing them.
+- So you look good for your wife.
+- So you set a good example for your sons.
+- So you have the energy to pursue interesting things.
+- So you feel amazing.
+
+These are not abstract benefits. They are things you can appreciate every single day.
+
+## Your Most Valuable Possession
+
+You cannot simply purchase health and fitness.
+
+You can buy gym equipment, good food and professional advice. You still have to do the work.
+
+And what could be more deserving of that work?
+
+Your health underpins so much of what you value. Your independence, your adventures, your relationships and your enjoyment of ordinary life.
+
+Look after it accordingly.
+
+**Health gives you the freedom to enjoy everything else.**
