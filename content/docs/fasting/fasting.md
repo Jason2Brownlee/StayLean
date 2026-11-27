@@ -1,75 +1,88 @@
+---
+title: "Fasting: Less Is More"
+weight: 10
+---
 
+# Fasting: Less Is More
 
+Most approaches to health involve adding something.
 
-fasting
+A new supplement. A new exercise. A new food. A new routine.
 
-the idea of fasting is good
+Fasting is interesting because it does the opposite. It takes something away.
 
-remove a thing, rather than add a new thing
+There is an appealing simplicity to this philosophy.
 
-use carefully
+## What Is Fasting?
 
-summarize types and what works for me
+Fasting is voluntarily going without caloric intake for a period of time.
 
+There are several common approaches:
 
-what is my approach to fasting?
+- **Time-restricted eating:** Eating within a defined daily window, such as 16:8 or 18:6.
+- **One meal a day (OMAD):** Consuming your daily food intake in one meal.
+- **Alternate-day fasting:** Alternating between normal eating days and days of fasting or substantially reduced calorie intake.
+- **5:2 fasting:** Eating normally five days per week and restricting calories on two days.
+- **Extended fasting:** Going without caloric intake for 24 hours or longer, sometimes for several days.
 
-Why
-- easy
-	- it's about not doing something, rather than doing something
-	- taking away rather than adding
-	- all will power and environment
-- cheap
-	- no cost, other than mental
-- dramatic effect
-	- 1 kg per week usually
-- help maintain target
-- health
-	- give the stomach a break
-	- no need to be eating all the time
-- longevity
-	- caloric restriction is linked to life extension
+Different implementations of the same fundamental idea: spending less time eating.
 
+## Why Fast?
 
-My approach
+The appeal of fasting is straightforward.
 
-- skip breakfast
-	- 18:6
-- skip breakfast and lunch:
-	- 23:3
-- allowed
-	- water
-	- black coffee
-	- vitamins
-- occasional
-	- 48 hour fast
-	- 72 hour fast
+- **Simple:** It involves not doing something rather than doing something.
+- **Cheap:** There are no products to buy.
+- **Convenient:** Fewer meals to organise, prepare and clean up after.
+- **Weight management:** It can help reduce overall calorie consumption.
+- **Health:** It provides a break from constant eating.
+- **Longevity:** Calorie restriction has been linked to life extension in animal studies, although the effects on human lifespan remain uncertain.
 
+Perhaps the most appealing aspect is philosophical.
 
-What to do if hungry
+You are trying to achieve something by removing a behaviour rather than introducing another one.
 
-- stay way from people eating
-- stay out of the kitchen
-- get out of the house
-- drink a full glass of water
-- drink coffee
-- drink decaf coffee
-- harden the fuck up
+**Sometimes the most effective intervention is subtraction.**
 
+## Your Experience With Fasting
 
-Problems
+You have experimented with several approaches over the years.
 
-- overeating for a given mean
-- overeating when not fasting anymore
-- ideas of food become cravings
+Skipping breakfast. Eating within a shorter window. Eating one meal a day. Occasionally experimenting with 48-hour and 72-hour fasts.
 
+Water and black coffee have been your usual drinks during these periods.
 
-books that helped
-- The Complete Guide to Fasting, 2016.
-	https://amzn.to/3j7vcvc
-- The Obesity Code: Unlocking the Secrets of Weight Loss, 2016.
-	https://amzn.to/3fz8Dx6
-- Lifespan: Why We Age―and Why We Don't Have To, 2019.
-	https://amzn.to/2ZqML1f
-- Life In The Fasting Lane, 2020.
-	https://amzn.to/2WjxRbc
+You have generally found fasting easier when already eating low carb and considerably harder when recovering from a slip.
+
+But you also know that longer fasts can create problems. Thoughts of food become cravings. Hunger becomes distracting. You overeat when you finally sit down to a meal.
+
+The apparent simplicity of fasting can conceal the difficulty of what follows.
+
+## Manage the Environment
+
+You don't need to spend your time thinking about food.
+
+Get out of the kitchen. Get out of the house. Keep yourself occupied.
+
+Drink water regularly. Enjoy a black coffee if you want one.
+
+But distinguish habitual thoughts about food from genuine hunger. If you are hungry, eat a satisfying meal.
+
+The objective is not to demonstrate how long you can go without eating.
+
+## Use It Carefully
+
+The biggest problem with fasting is overeating afterwards.
+
+What have you achieved if the calories you avoided are subsequently consumed because you are ravenously hungry?
+
+You have exchanged a comfortable routine for an uncomfortable one, potentially achieving very little.
+
+Don't use fasting as punishment for a slip. Don't use increasingly long fasts to accelerate weight loss.
+
+If regular, satisfying meals work better, eat regular, satisfying meals.
+
+Fasting is a tool, not an obligation.
+
+**The objective is to simplify your life, not make it an endurance contest.**
+

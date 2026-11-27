@@ -1,46 +1,75 @@
+---
+title: OMAD Is Not the Answer
+weight: 20
+---
 
+# OMAD Is Not the Answer
 
+Just because you can do something doesn't mean you should.
 
-omad
+One meal a day (OMAD) is exactly what it sounds like: consuming your entire daily food intake in a single meal.
 
-one meal a day
+You've done it before. You've also experienced its limitations.
 
-you can do it
-you have done it
-it is hard
+Don't confuse a short-term result with a long-term solution.
 
-don't jump straight htere
-you will end up overeating at dinner
-worse, eating the wrong things and losing progress
+## Don't Rush Into It
 
-it's for later, after weeks of low carb
+Going straight from a prolonged slip to one meal a day is particularly difficult.
 
-if you don't want a full lunch, that's fine
-dont skip it
-eat something
+You spend the afternoon thinking about food. You become increasingly hungry. By dinner, your ability to make sensible decisions has deteriorated.
 
-just have handful of nuts and a large cup of tea
+You often don't make it to dinner. You eat, then skip, then eat too many calories for the day.
 
-kill any hunger that might drive
-	eating an early dinner
-	over eating at dinner
-	eating bading at or after dinner
-	etc
+If you make it to dinner, you eat too much. You eat things you hadn't intended to eat. You continue eating after dinner.
 
+You have found OMAD considerably easier after several weeks of eating low carb, when your appetite is more manageable.
 
-it has failed for me in the past:
+But easier does not necessarily mean better.
 
-failure of one meal per day
+## Have Something for Lunch
 
-one meal per day works, but it is short term
-it will crash weight and other metrics over a few weeks
-as soon as a lucnh meal is introduced, it will result in binge eating or over eating
-also any slip at all also results in over eating or binge eating
-finally, it is hard. it hurts during the day
+You don't always need an elaborate lunch.
 
-it is better to have a lunch, delayed if you like
-but to ensure the lunch is low carb
+Have some eggs. A handful of nuts and a large cup of tea. Something more substantial if you're hungry.
 
-the only long term solution is to eat 2 means per day that are low carb
-it is sustainable
-as long as all junk food and carbs are excluded
+The purpose is to avoid arriving at dinner ravenously hungry.
+
+You know what excessive hunger can lead to:
+
+- Eating dinner earlier than intended.
+- Overeating at dinner.
+- Making poor food choices.
+- Continuing to eat after dinner.
+
+A satisfying lunch can prevent an entire evening of mindless eating.
+
+**Don't make dinner harder by neglecting lunch.**
+
+## Remember Why It Failed
+
+OMAD has produced short-term results for you in the past.
+
+But remember what happened afterwards.
+
+Reintroducing lunch led to overeating. A slip led to binge eating. Maintaining the routine required enduring considerable discomfort during the day.
+
+It was hard. It hurt. It wasn't sustainable.
+
+Don't remember the results while conveniently forgetting the costs.
+
+**A strategy that repeatedly ends in overeating is not a successful strategy.**
+
+## Two Meals Work
+
+You already have a more sustainable approach.
+
+Two satisfying, predominantly low-carb meals. Simple food. Adequate nutrition. Manageable hunger. Minimal reliance on willpower.
+
+Have a later lunch if that suits you. Keep it simple. Enjoy dinner with the family.
+
+You don't need to spend your afternoons battling hunger to prove your resolve.
+
+The objective is to establish a way of eating that you can maintain for years, not endure for weeks.
+
+**Choose the routine you can live with, not the one you can temporarily survive.**

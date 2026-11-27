@@ -86,3 +86,11 @@ a collection of very short motivating essays
 pick it up, read one or two, get a mental reset
 get on the path, stay on the path,
 
+this book is about what i think as of 2026
+it is generally what motivated me to lose 30kg in 2016
+it is what has motivated me over the last 10+ years
+it is important to me
+not much of it may be true, the result is more important to me at this stage
+
+
+
