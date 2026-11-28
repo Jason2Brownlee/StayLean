@@ -1,6 +1,6 @@
 ---
 title: Be Wealthy in Health
-weight: 503
+weight: 504
 ---
 
 # Be Wealthy in Health

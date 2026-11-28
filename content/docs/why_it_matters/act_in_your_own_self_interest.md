@@ -1,6 +1,6 @@
 ---
 title: Act in Your Own Self-Interest
-weight: 509
+weight: 510
 ---
 
 # Act in Your Own Self-Interest

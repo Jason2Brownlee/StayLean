@@ -1,6 +1,6 @@
 ---
 title: Vanity is Fine
-weight: 506
+weight: 507
 ---
 
 # Vanity is Fine
