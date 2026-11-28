@@ -3,7 +3,6 @@ title: Why Bother?
 weight: 80
 ---
 
-
 # Why Bother?
 
 What could possibly be more important than your health?
