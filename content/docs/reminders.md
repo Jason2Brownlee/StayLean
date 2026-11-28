@@ -1,9 +1,9 @@
 ---
-title: Reminders
-weight: 102
+title: "Appendix A: Personal Reminders"
+weight: 2001
 ---
 
-# Reminders
+# Appendix A: Personal Reminders
 
 These are personal rules and reminders accumulated over years of experimenting with diet, exercise and weight management. They reflect what I have found helpful in managing my own habits, rather than universal rules for healthy living.
 

@@ -1,9 +1,9 @@
 ---
-title: Further Reading
-weight: 101
+title: "Appendix B: Further Reading"
+weight: 2002
 ---
 
-# Further Reading
+# Appendix B: Further Reading
 
 The following books and resources explore many of the ideas discussed throughout this book.
 
