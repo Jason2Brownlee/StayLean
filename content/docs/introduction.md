@@ -168,7 +168,7 @@ The path is not a temporary programme that I complete and then abandon. It is my
 
 **The objective is to make healthy living ordinary.**
 
-## Why Bother?
+## Why Bother? ## Why Bother? {#why-bother-exercise}
 
 There is an element of vanity in all of this.
 
