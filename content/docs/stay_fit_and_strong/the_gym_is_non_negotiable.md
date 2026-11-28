@@ -1,6 +1,6 @@
 ---
 title: The Gym Is Non-Negotiable
-weight: 803
+weight: 804
 ---
 
 # The Gym Is Non-Negotiable

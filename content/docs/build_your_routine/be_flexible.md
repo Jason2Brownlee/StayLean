@@ -1,6 +1,6 @@
 ---
 title: Be Flexible
-weight: 907
+weight: 908
 ---
 
 # Be Flexible

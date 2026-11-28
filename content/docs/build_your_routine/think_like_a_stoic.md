@@ -1,6 +1,6 @@
 ---
 title: Think Like a Stoic
-weight: 902.5
+weight: 903
 ---
 
 # Think Like a Stoic

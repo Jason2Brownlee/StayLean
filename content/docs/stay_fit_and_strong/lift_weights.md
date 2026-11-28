@@ -1,6 +1,6 @@
 ---
 title: Lift Weights
-weight: 805
+weight: 806
 ---
 
 # Lift Weights

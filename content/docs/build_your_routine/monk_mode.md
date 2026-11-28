@@ -1,6 +1,6 @@
 ---
 title: Monk Mode
-weight: 903
+weight: 904
 ---
 
 # Monk Mode
