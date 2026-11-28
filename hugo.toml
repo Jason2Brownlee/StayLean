@@ -21,3 +21,6 @@ theme = 'hugo-book'
 
 [params]
 	BookSearch = false
+
+  # support relative links in a hugo book  (e.g. cross refs)
+  BookPortableLinks = 'warning'
