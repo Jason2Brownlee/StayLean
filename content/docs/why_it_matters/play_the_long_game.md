@@ -1,5 +1,5 @@
 ---
-title: Play The Long Game
+title: Play the Long Game
 weight: 502
 ---
 

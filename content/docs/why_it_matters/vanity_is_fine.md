@@ -3,7 +3,7 @@ title: Vanity is Fine
 weight: 506
 ---
 
-# Vanity Is Fine
+# Vanity is Fine
 
 Stop pretending that you don't care how you look.
 
