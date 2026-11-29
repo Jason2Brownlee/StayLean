@@ -1,6 +1,6 @@
 # Stay Lean
 
-Book.
+Visit: http://JasonBrownlee.me/StayLean
 
 ## Run
 
@@ -12,7 +12,6 @@ cd StayLean
 hugo server
 open http://localhost:1313/
 ```
-
 
 ## Install
 
@@ -26,3 +25,9 @@ git submodule add https://github.com/alex-shpak/hugo-book themes/hugo-book
 echo "theme = 'hugo-book'" >> hugo.toml
 ...
 ```
+
+## Resources
+
+* Hugo: https://gohugo.io/
+* hugo-book theme: https://github.com/alex-shpak/hugo-book
+* Deploy to GitHub Pages https://gohugo.io/host-and-deploy/deploy-to-github-pages/
