@@ -9,7 +9,7 @@ You probably worry more about cancer than heart disease.
 
 Perhaps you have your priorities wrong.
 
-In 2024, heart disease killed 683,491 Americans. Cancer killed 619,876. Heart disease alone accounted for more than one in five deaths in the United States.[1]
+In 2024, heart disease killed 683,491 Americans. Cancer killed 619,876. Heart disease alone accounted for more than one in five deaths in the United States.[^1]
 
 This is not some obscure disease you might be unlucky enough to develop.
 
@@ -79,4 +79,4 @@ The habits you establish today will help determine whether they do.
 
 ---
 
-[1] National Center for Health Statistics (2026). *[Mortality in the United States, 2024](https://www.cdc.gov/nchs/products/databriefs/db548.htm)*. NCHS Data Brief No. 548. Centers for Disease Control and Prevention.
+[^1] National Center for Health Statistics (2026). *[Mortality in the United States, 2024](https://www.cdc.gov/nchs/products/databriefs/db548.htm)*. NCHS Data Brief No. 548. Centers for Disease Control and Prevention.
