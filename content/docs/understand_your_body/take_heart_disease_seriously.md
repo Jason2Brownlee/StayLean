@@ -77,6 +77,4 @@ The habits you establish today will help determine whether they do.
 
 **Look after the system that keeps you alive.**
 
----
-
-[^1] National Center for Health Statistics (2026). *[Mortality in the United States, 2024](https://www.cdc.gov/nchs/products/databriefs/db548.htm)*. NCHS Data Brief No. 548. Centers for Disease Control and Prevention.
+[^1]: National Center for Health Statistics (2026). *[Mortality in the United States, 2024](https://www.cdc.gov/nchs/products/databriefs/db548.htm)*. NCHS Data Brief No. 548. Centers for Disease Control and Prevention.
