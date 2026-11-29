@@ -4,6 +4,10 @@ locale = 'en-us'
 title = 'Stay Lean'
 theme = 'hugo-book'
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
 # allow me to slip in some html
 [markup.goldmark.renderer]
   unsafe = true
