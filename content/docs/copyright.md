@@ -11,7 +11,7 @@ Copyright © 2026 Jason Brownlee. All rights reserved.
 No part of this publication may be reproduced, distributed, or transmitted in any form or by any means without prior written permission from the author, except for brief quotations used in reviews and other uses permitted by copyright law.
 
 ## Edition
-Edition: https://JasonBrownlee.me/StayLean\
+Latest: https://JasonBrownlee.me/StayLean\
 Version: 1.0\
 Date: December 2026
 
