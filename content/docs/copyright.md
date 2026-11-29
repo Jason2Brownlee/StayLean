@@ -11,7 +11,7 @@ Copyright © 2026 Jason Brownlee. All rights reserved.
 No part of this publication may be reproduced, distributed, or transmitted in any form or by any means without prior written permission from the author, except for brief quotations used in reviews and other uses permitted by copyright law.
 
 ## Edition
-Edition: Website\
+Edition: https://JasonBrownlee.me/StayLean\
 Version: 1.0\
 Date: December 2026
 
@@ -21,7 +21,7 @@ Large language models (LLMs) were used to help transform the author's notes and 
 
 ## About the Author
 
-Jason Brownlee is a computer scientist, software engineer, and Quake archivist.
+Jason Brownlee is a computer scientist and software engineer.
 
 **Website:** https://JasonBrownlee.me/\
 **Email:** Jason.Brownlee05@gmail.com
