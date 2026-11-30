@@ -12,7 +12,7 @@ Welcome! You have discovered my book:
 ## Read the Book
 
 * Online: [Read Now](/docs)
-* Download: epub, pdf (_soon_)
+* Download: [epub](/stay_lean.epub), [pdf](/stay_lean.pdf)
 * Purchase: Kindle, Paperback (_soon_)
 
 ## Table of Contents
