@@ -15,7 +15,7 @@ Welcome! You have discovered my book:
 
 * Online: [Read Now](/docs)
 * Download: [epub](/stay_lean.epub), [pdf](/stay_lean.pdf)
-* Purchase: [Kindle](https://link.amazon/B05pQY5fP), Paperback (_soon_)
+* Purchase: [Kindle](https://link.amazon/B05pQY5fP), [Paperback](https://link.amazon/B01viERPf)
 
 ## Table of Contents
 
