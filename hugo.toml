@@ -1,5 +1,4 @@
 baseURL = 'https://jasonbrownlee.me/StayLean/'
-# baseURL = 'https://jasonbrownlee.me/StayLean/'
 locale = 'en-us'
 title = 'Stay Lean'
 theme = 'hugo-book'
@@ -28,3 +27,6 @@ theme = 'hugo-book'
 
   # support relative links in a hugo book  (e.g. cross refs)
   BookPortableLinks = 'warning'
+
+  # book cover
+  BookLogo = 'cover_small.png'
