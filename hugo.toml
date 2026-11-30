@@ -21,6 +21,15 @@ theme = 'hugo-book'
   weight = 2
 
 
+# [[menu.after]]
+#   name = "Get Kindle"
+#   url = "/docs/"
+#   weight = 1
+# [[menu.after]]
+#   name = "Get Paperback"
+#   url = "/docs/"
+#   weight = 2
+
 
 [params]
 	BookSearch = false
