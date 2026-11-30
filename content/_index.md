@@ -9,6 +9,8 @@ Welcome! You have discovered my book:
 
 * **Stay Lean**: _Help for Getting Back on the Path_, Jason Brownlee, 2026.
 
+[![Stay Lean: Help for Getting Back on the Path](/cover_small.png)](/docs)
+
 ## Read the Book
 
 * Online: [Read Now](/docs)
